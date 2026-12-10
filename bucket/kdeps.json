@@ -1,12 +1,12 @@
 {
-    "version": "3.22.0",
+    "version": "3.23.0",
     "architecture": {
         "64bit": {
-            "url": "https://github.com/kdeps/kdeps/releases/download/v3.22.0/kdeps_Windows_x86_64.zip",
+            "url": "https://github.com/kdeps/kdeps/releases/download/v3.23.0/kdeps_Windows_x86_64.zip",
             "bin": [
                 "kdeps.exe"
             ],
-            "hash": "33401827ac9e4fb518cf28e980a051f2061a3a09d7fd8d94f2ca25aea075990b"
+            "hash": "8991aaf322aaf5e8dec9a7171f2049a9722468a7cec56145a2c5d2d6fbfea047"
         }
     },
     "homepage": "https://kdeps.com",
