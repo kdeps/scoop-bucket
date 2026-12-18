@@ -1,12 +1,12 @@
 {
-    "version": "3.32.0-nightly202612170826",
+    "version": "3.32.0-nightly202612180808",
     "architecture": {
         "64bit": {
-            "url": "https://github.com/kdeps/kdeps/releases/download/v3.32.0-nightly202612170826/kdeps_Windows_x86_64.zip",
+            "url": "https://github.com/kdeps/kdeps/releases/download/v3.32.0-nightly202612180808/kdeps_Windows_x86_64.zip",
             "bin": [
                 "kdeps.exe"
             ],
-            "hash": "266c3a9f3b06772f6e3ac5a9704193c14fee9dcb7874bf1996e73148445352d3"
+            "hash": "a621373aa5d23075ddf1b46e226d5967237421da1424745a49fa245fce527e44"
         }
     },
     "homepage": "https://kdeps.com",
